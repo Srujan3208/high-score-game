@@ -1,88 +1,66 @@
-# high-score-game
-Python console application that tracks and stores high scores with voice feedback using text-to-speech.
 # High Score Game
 
-A Python-based console application that generates a random score, compares it with a previously stored high score, and updates the record using file handling. The application also provides voice feedback using text-to-speech for enhanced user interaction.
+A Python console game that generates a score, compares it with a saved high score and updates the record when a new best score is achieved.
 
----
+## Why this project?
 
-## Overview
-
-This project demonstrates the practical use of core Python concepts such as random number generation, file handling, conditional logic, and integration of external libraries. The high score is stored persistently, ensuring data is retained across multiple executions.
-
----
+The project demonstrates persistent data using file handling: information can be retained between program runs instead of being lost when the application closes.
 
 ## Features
 
-- Random score generation
-- Persistent high score storage using a text file
-- Automatic high score comparison and update
-- Voice feedback using text-to-speech
-- Clean and beginner-friendly Python code
+- Generate a random score.
+- Read the previous high score from a local file.
+- Compare the current score with the stored record.
+- Update the record when the player beats it.
+- Provide spoken feedback using text-to-speech.
 
----
+## Technology stack
 
-## Technologies Used
+| Technology | Purpose |
+|---|---|
+| Python 3 | Application logic |
+| `random` | Score generation |
+| `os` / file handling | Access local score storage |
+| `pyttsx3` | Voice feedback |
 
-- Python 3
-- `random` module
-- `os` module
-- `pyttsx3` (Text-to-Speech library)
+## Project structure
 
----
-
-## Project Structure
----
+```text
 high-score-game/
-│
-├── game.py # Main application logic
-├── hscore.txt # Stores the highest score
-├── LICENSE # MIT License
-└── README.md # Project documentation
+├── game.py       # Main game logic
+├── hscore.txt    # Persistent high-score value
+├── LICENSE
+└── README.md
+```
 
-## How to Run the Project
+## Run locally
 
-1. Clone the repository:
-   https://github.com/Srujan3208/high-score-game.git
-2. Navigate to the project directory:
-   cd high-score-game
-3. Install the required dependency:
-   pip install pyttsx3
-4. Run the application:
-   game.py
+```bash
+git clone https://github.com/Srujan3208/high-score-game.git
+cd high-score-game
+python -m pip install pyttsx3
+python game.py
+```
 
----
+## How it works
 
-## Learning Outcomes
+1. Load the saved high score from the local file.
+2. Generate a new score.
+3. Compare the new score with the previous record.
+4. Save the new record if it is higher.
+5. Announce the result.
 
-- Understanding file handling for persistent data storage
-- Working with external Python libraries
-- Implementing conditional logic
-- Writing clean and maintainable Python programs
+## Possible improvements
 
----
+- Add player names and a leaderboard.
+- Handle missing or corrupted score files safely.
+- Add difficulty levels and replay controls.
+- Add unit tests and a graphical interface.
 
-## Future Enhancements
+## Project status
 
-- Player name support
-- Leaderboard for multiple players
-- Menu-driven gameplay
-- Graphical User Interface (GUI)
-
----
+Python console application. The leaderboard, difficulty levels and GUI are future enhancements, not claimed as existing features.
 
 ## Author
 
-**Srujan**
-
----
-
-## License
-
-This project is licensed under the MIT License.
-
-
-
-
-
-
+**Srujan** · [GitHub](https://github.com/Srujan3208)
